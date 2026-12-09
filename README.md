@@ -67,3 +67,5 @@ Other
 
 https://proxypal.net
 
+
+https://webproxy.stealthy.co/
