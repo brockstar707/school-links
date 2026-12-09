@@ -69,3 +69,5 @@ https://proxypal.net
 
 
 https://webproxy.stealthy.co/
+
+chrome://policy
